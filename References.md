@@ -8,9 +8,10 @@
 ## Publications 
 
 ### 2020 <br><br>
-Lück S., M. Strickert, M. Lorbeer, F. Melchert, A. Backhaus, D. Kilias, U. Seiffert, P. Schweizer, A. Djamei, and D. Douchkov.
-“Macrobot” – an automated segmentation-based system for powdery mildew disease quantification. Plant Phenomics (submitted)
- <br>
+‘Macrobot’–an automated segmentation-based system for powdery mildew disease quantification
+Stefanie Lück, Marc Strickert, Maximilian Lorbeer, Friedrich Melchert, Andreas Backhaus, David Kilias, Udo Seiffert, Patrick Schweizer, Armin Djamei, Dimitar Douchkov
+bioRxiv 2020.03.16.993451; doi: https://doi.org/10.1101/2020.03.16.993451
+<br>
 ### 2019<br><br>
  
 Lueck et al., (2019). “Blaster” – a graphical user interface for common sequence analysis tools. Journal of Open Source Software, 4(44), 1411, https://doi.org/10.21105/joss.01411 <br>

@@ -22,3 +22,11 @@ To submit a pull request, please follow this steps:
 * Makes changes, add files and commit
 * `git push -u origin [Branch Name]`
 * On GitHub open a pull request “Compare & pull request”
+
+## 5. Bug reports
+Please open a new issue on GitHub (https://github.com/snowformatics/macrobot/issues/new) and assign the label "bug". Enter a title and description which should contain the following information:
+* Macrobot software version
+* Python version
+* Operation system and version
+* Error messages
+In addition, we recommend to upload the images which created the problems in order to debug or adjust the software.

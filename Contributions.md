@@ -7,7 +7,11 @@ The BluVision Macrobot module has reached the alpha status and we would like to 
 
 We have developed prototypes for [Bipolaris ](https://en.wikipedia.org/wiki/Cochliobolus_sativus)and [Fusarium](https://en.wikipedia.org/wiki/Fusarium) pathogens. Both pathogens should be implemented inside the macrobot system including documentation and tests.
 
-## 3. Working on issues
+## 3. Cross platform
+
+We are looking for people who could try the software and help with debugging on Linux and macOS  operating systems.
+
+## 4. Working on issues
 Search for issues with label "good first issue" or "help wanted". 
 
 To submit a pull request, please follow this steps:

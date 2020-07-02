@@ -11,9 +11,9 @@ We have developed prototypes for [Bipolaris ](https://en.wikipedia.org/wiki/Coch
 Search for issues with label "good first issue" or "help wanted". 
 To submit a submit a pull request, please follow:
 * Fork our repository on GitHub
-* git clone https://github.com/your-username/macrobot.git
-* cd macrobot
-* git checkout -b [Branch Name]
+* `git clone https://github.com/your-username/macrobot.git`
+* `cd macrobot`
+* `git checkout -b [Branch Name]`
 * Makes changes, add files and commit
-* git push -u origin [Branch Name]
+* `git push -u origin [Branch Name]`
 * On GitHub open a pull request “Compare & pull request”

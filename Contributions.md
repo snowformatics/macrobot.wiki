@@ -9,7 +9,8 @@ We have developed prototypes for [Bipolaris ](https://en.wikipedia.org/wiki/Coch
 
 ## 3. Working on issues
 Search for issues with label "good first issue" or "help wanted". 
-To submit a submit a pull request, please follow:
+
+To submit a pull request, please follow:
 * Fork our repository on GitHub
 * `git clone https://github.com/your-username/macrobot.git`
 * `cd macrobot`

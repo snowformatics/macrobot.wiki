@@ -6,3 +6,14 @@ The BluVision Macrobot module has reached the alpha status and we would like to 
 ## 2. Implement more pathogens
 
 We have developed prototypes for [Bipolaris ](https://en.wikipedia.org/wiki/Cochliobolus_sativus)and [Fusarium](https://en.wikipedia.org/wiki/Fusarium) pathogens. Both pathogens should be implemented inside the macrobot system including documentation and tests.
+
+## 3. Working on issues
+Search for issues with label "good first issue" or "help wanted". 
+To submit a submit a pull request, please follow:
+* Fork our repository on GitHub
+* git clone https://github.com/your-username/macrobot.git
+* cd macrobot
+* git checkout -b [Branch Name]
+* Makes changes, add files and commit
+* git push -u origin [Branch Name]
+* On GitHub open a pull request “Compare & pull request”

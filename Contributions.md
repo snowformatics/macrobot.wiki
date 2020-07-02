@@ -29,4 +29,9 @@ Please open a new issue on GitHub (https://github.com/snowformatics/macrobot/iss
 * Python version
 * Operation system and version
 * Error messages
+
 In addition, we recommend to upload the images which created the problems in order to debug or adjust the software.
+
+# Contact
+Please do not hesitate to contact us:
+https://github.com/snowformatics
